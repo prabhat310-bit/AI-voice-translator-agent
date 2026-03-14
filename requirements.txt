@@ -1,0 +1,8 @@
+langchain
+langchain-groq
+langchain-core
+langchain-community
+sounddevice
+faster-whisper
+scipy
+python-dotenv
