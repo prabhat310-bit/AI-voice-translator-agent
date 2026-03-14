@@ -14,11 +14,14 @@ LangChain agent and Groq Llama-3 model.
 
 ## Tech Stack
 
-- Python
+- Python development
 - LangChain
 - Groq LLM (Llama 3)
 - Faster Whisper
 - SoundDevice
+- Agent architecture
+- Prompt engineering
+- LLM API integration
 
 ## Project Architecture
 
