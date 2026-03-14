@@ -1,6 +1,7 @@
 # AI Voice Translator Agent
 
-This is an AI Agent translater that can translate both text and voice input into different languages of user's choice.
+This is an AI Agent translater that can translate both text and voice input into different languages of user's choice. It uses a
+LangChain agent and Groq Llama-3 model.
 
 ## Features
 
